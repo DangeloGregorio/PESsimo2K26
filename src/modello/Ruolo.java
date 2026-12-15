@@ -8,6 +8,6 @@ package modello;
  *
  * @author dangelo.gregorio
  */
-public class Ruolo {
-    
+public enum Ruolo {
+    POR, DIF, CEN, ATT
 }
