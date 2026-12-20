@@ -14,8 +14,9 @@ import modello.Ruolo;
  *
  * @author dange
  */
-public class GestoreRosa {
-private int crediti = 500;
+public class GestoreRosa {  //Gestisce i 500 crediti, il modulo scelto, gli 11 titolari e le 5 riserve in panchina.
+
+    private int crediti = 500;
     private Modulo modulo = new Modulo("4-3-3");
     private List<Giocatore> titolari = new ArrayList<>();
     private List<Giocatore> panchina = new ArrayList<>();
@@ -97,15 +98,34 @@ private int crediti = 500;
     private int contaInLista(List<Giocatore> lista, Ruolo r) {
         int cont = 0;
         for (Giocatore g : lista) {
-            if (g.getRuolo() == r) cont++;
+            if (g.getRuolo() == r) {
+                cont++;
+            }
         }
         return cont;
     }
 
-    public int getCrediti() { return crediti; }
-    public Modulo getModulo() { return modulo; }
-    public List<Giocatore> getTitolari() { return titolari; }
-    public List<Giocatore> getPanchina() { return panchina; }
-    public boolean squadraPronta() { return titolari.size() == 11; }
-    public void aggiungiPremio(int premio) { this.crediti += premio; }
+    public int getCrediti() {
+        return crediti;
+    }
+
+    public Modulo getModulo() {
+        return modulo;
+    }
+
+    public List<Giocatore> getTitolari() {
+        return titolari;
+    }
+
+    public List<Giocatore> getPanchina() {
+        return panchina;
+    }
+
+    public boolean squadraPronta() {
+        return titolari.size() == 11;
+    }
+
+    public void aggiungiPremio(int premio) {
+        this.crediti += premio;
+    }
 }

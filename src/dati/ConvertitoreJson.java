@@ -48,8 +48,7 @@ public class ConvertitoreJson {
     // trasforma il testo json in una lista di squadre avversarie
     public static List<SquadraAvversaria> leggiAvversari(String json) {
         List<SquadraAvversaria> lista = new ArrayList<>();
-        
-        
+
         JsonArray array = JsonParser.parseString(json).getAsJsonObject().getAsJsonArray("teams"); // apre il json e prende la lista chiamata teams
         if (array == null) {
             return lista;
@@ -62,14 +61,14 @@ public class ConvertitoreJson {
             String id = testo(obj, "idTeam", "0");
             String nome = testo(obj, "strTeam", "Squadra");
             String stadio = testo(obj, "strStadium", "Stadio");
-            
+
             // calcola il premio in base alla difficolta della squadra
             int premio = (difficolta - 800) / 2;
 
             lista.add(new SquadraAvversaria(id, nome, stadio, difficolta, premio));
             difficolta += 20;
         }
-        
+
         return lista;
     }
 
@@ -95,12 +94,12 @@ public class ConvertitoreJson {
 
     // calcola il prezzo aggiungendo un extra per attaccanti e centrocampisti
     private static int calcolaPrezzo(int forza, Ruolo ruolo) {
-        int base = (forza - 65) * 2;
+        int base = (forza - 70) * 2;
         if (ruolo == Ruolo.ATT) {
-            return base + 12;
+            return base + 8;
         }
         if (ruolo == Ruolo.CEN) {
-            return base + 6;
+            return base + 4;
         }
         return base;
     }

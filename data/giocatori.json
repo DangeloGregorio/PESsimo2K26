@@ -1,15 +1,169 @@
 {
   "player": [
-    { "idPlayer": "34145411", "strPlayer": "Alisson Becker", "strPosition": "Goalkeeper", "strTeam": "Liverpool", "dateBorn": "1992-10-02", "strSigning": "£66.8m", "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/alisson.png" },
-    { "idPlayer": "34161321", "strPlayer": "David Raya", "strPosition": "Goalkeeper", "strTeam": "Arsenal", "dateBorn": "1995-09-15", "strSigning": "£27m", "strCutout": "" },
+    {
+      "idPlayer": "34145411",
+      "strPlayer": "Alisson Becker",
+      "strPosition": "Goalkeeper",
+      "strTeam": "Liverpool",
+      "dateBorn": "1992-10-02",
+      "strSigning": "£66.8m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/alisson.png"
+    },
+    {
+      "idPlayer": "34161321",
+      "strPlayer": "David Raya",
+      "strPosition": "Goalkeeper",
+      "strTeam": "Arsenal",
+      "dateBorn": "1995-09-15",
+      "strSigning": "£27m",
+      "strCutout": ""
+    },
 
-    { "idPlayer": "34169842", "strPlayer": "William Saliba", "strPosition": "Centre-Back", "strTeam": "Arsenal", "dateBorn": "2001-03-24", "strSigning": "£27m", "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/saliba.png" },
-    { "idPlayer": "34145420", "strPlayer": "Virgil van Dijk", "strPosition": "Centre-Back", "strTeam": "Liverpool", "dateBorn": "1991-07-08", "strSigning": "£75m", "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/vandijk.png" },
-    { "idPlayer": "34164510", "strPlayer": "Ruben Dias", "strPosition": "Centre-Back", "strTeam": "Manchester City", "dateBorn": "1997-05-14", "strSigning": "£65m", "strCutout": "" },
-    { "idPlayer": "34179012", "strPlayer": "Destiny Udogie", "strPosition": "Left-Back", "strTeam": "Tottenham Hotspur", "dateBorn": "2002-11-28", "strSigning": "£15m", "strCutout": "" },
+    {
+      "idPlayer": "34169842",
+      "strPlayer": "William Saliba",
+      "strPosition": "Centre-Back",
+      "strTeam": "Arsenal",
+      "dateBorn": "2001-03-24",
+      "strSigning": "£27m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/saliba.png"
+    },
+    {
+      "idPlayer": "34145420",
+      "strPlayer": "Virgil van Dijk",
+      "strPosition": "Centre-Back",
+      "strTeam": "Liverpool",
+      "dateBorn": "1991-07-08",
+      "strSigning": "£75m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/vandijk.png"
+    },
+    {
+      "idPlayer": "34164510",
+      "strPlayer": "Ruben Dias",
+      "strPosition": "Centre-Back",
+      "strTeam": "Manchester City",
+      "dateBorn": "1997-05-14",
+      "strSigning": "£65m",
+      "strCutout": ""
+    },
+    {
+      "idPlayer": "34179012",
+      "strPlayer": "Destiny Udogie",
+      "strPosition": "Left-Back",
+      "strTeam": "Tottenham Hotspur",
+      "dateBorn": "2002-11-28",
+      "strSigning": "£15m",
+      "strCutout": ""
+    },
+    {
+      "idPlayer": "34160211",
+      "strPlayer": "Trent Alexander-Arnold",
+      "strPosition": "Right-Back",
+      "strTeam": "Liverpool",
+      "dateBorn": "1998-10-07",
+      "strSigning": "",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/trent.png"
+    },
 
-    { "idPlayer": "34161109", "strPlayer": "Rodri", "strPosition": "Defensive Midfield", "strTeam": "Manchester City", "dateBorn": "1996-06-22", "strSigning": "£62.8m", "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/rodri.png" },
-    { "idPlayer": "34163412", "strPlayer": "Declan Rice", "strPosition": "Defensive Midfield", "strTeam": "Arsenal", "dateBorn": "1999-01-14", "strSigning": "£105m", "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/rice.png" },
-    { "idPlayer": "34158923", "strPlayer": "Martin Odegaard", "strPosition": "Attacking Midfield", "strTeam": "Arsenal", "dateBorn": "1998-12-17", "strSigning": "£30m", "strCutout": "" },
-    { "idPlayer": "34178451", "strPlayer": "Cole Palmer", "strPosition": "Attacking Midfield", "strTeam": "Chelsea", "dateBorn": "2002-05-06", "strSigning": "£40m", "strCutout": "" },
-    { "id
+    {
+      "idPlayer": "34161109",
+      "strPlayer": "Rodri",
+      "strPosition": "Defensive Midfield",
+      "strTeam": "Manchester City",
+      "dateBorn": "1996-06-22",
+      "strSigning": "£62.8m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/rodri.png"
+    },
+    {
+      "idPlayer": "34163412",
+      "strPlayer": "Declan Rice",
+      "strPosition": "Defensive Midfield",
+      "strTeam": "Arsenal",
+      "dateBorn": "1999-01-14",
+      "strSigning": "£105m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/rice.png"
+    },
+    {
+      "idPlayer": "34158923",
+      "strPlayer": "Martin Odegaard",
+      "strPosition": "Attacking Midfield",
+      "strTeam": "Arsenal",
+      "dateBorn": "1998-12-17",
+      "strSigning": "£30m",
+      "strCutout": ""
+    },
+    {
+      "idPlayer": "34178451",
+      "strPlayer": "Cole Palmer",
+      "strPosition": "Attacking Midfield",
+      "strTeam": "Chelsea",
+      "dateBorn": "2002-05-06",
+      "strSigning": "£40m",
+      "strCutout": ""
+    },
+    {
+      "idPlayer": "34162055",
+      "strPlayer": "Alexis Mac Allister",
+      "strPosition": "Central Midfield",
+      "strTeam": "Liverpool",
+      "dateBorn": "1998-12-24",
+      "strSigning": "£35m",
+      "strCutout": ""
+    },
+
+    {
+      "idPlayer": "34145937",
+      "strPlayer": "Bukayo Saka",
+      "strPosition": "Right Wing",
+      "strTeam": "Arsenal",
+      "dateBorn": "2001-09-05",
+      "strSigning": "",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/saka.png"
+    },
+    {
+      "idPlayer": "34167890",
+      "strPlayer": "Erling Haaland",
+      "strPosition": "Centre-Forward",
+      "strTeam": "Manchester City",
+      "dateBorn": "2000-07-21",
+      "strSigning": "£51.2m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/haaland.png"
+    },
+    {
+      "idPlayer": "34146350",
+      "strPlayer": "Mohamed Salah",
+      "strPosition": "Right Wing",
+      "strTeam": "Liverpool",
+      "dateBorn": "1992-06-15",
+      "strSigning": "£36.9m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/salah.png"
+    },
+    {
+      "idPlayer": "34156789",
+      "strPlayer": "Ollie Watkins",
+      "strPosition": "Centre-Forward",
+      "strTeam": "Aston Villa",
+      "dateBorn": "1995-12-30",
+      "strSigning": "£28m",
+      "strCutout": ""
+    },
+    {
+      "idPlayer": "34146910",
+      "strPlayer": "Son Heung-min",
+      "strPosition": "Left Wing",
+      "strTeam": "Tottenham Hotspur",
+      "dateBorn": "1992-07-08",
+      "strSigning": "£22m",
+      "strCutout": "https://www.thesportsdb.com/images/media/player/cutout/son.png"
+    },
+    {
+      "idPlayer": "34173456",
+      "strPlayer": "Nicolas Jackson",
+      "strPosition": "Centre-Forward",
+      "strTeam": "Chelsea",
+      "dateBorn": "2001-06-20",
+      "strSigning": "",
+      "strCutout": ""
+    }
+  ]
+}
